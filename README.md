@@ -1,7 +1,12 @@
-# Ali-Adel21's GitHub Profile
-# Hi there, I'm Ali! 👋
-I'm a passionate Full-Stack Web Developer and AI/ML Enthusiast with a strong background in Laravel, React, TypeScript, and Python. Currently, I'm diving deep into AI and machine learning at MEC Academy while pursuing my BIS degree at Sadat Academy. My goal is to create seamless, user-friendly experiences while continuously learning and growing in the tech world. Let's connect and build something amazing! ✨
+# Ali Adel
 
+**Software Engineer**
+---
+Business Informatics student focused on software engineering, problem-solving, and building practical software applications.
+
+I enjoy understanding how systems work, writing maintainable code, and turning technical ideas into working solutions.
+
+---
 
 # 💻 Tech Stack
  **Languages:**
@@ -43,8 +48,14 @@ I'm a passionate Full-Stack Web Developer and AI/ML Enthusiast with a strong bac
   <img src="https://img.shields.io/badge/Gmail-Contact%20Me-%23EA4335?logo=gmail&logoColor=white&style=for-the-badge" alt="Contact Me on Gmail">
 </a></p>
 
-# 📊 GitHub Stats
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ali-Adel21&show_icons=true&theme=radical)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Ali-Adel21&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=Ali-Adel21&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ali-Adel21&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
